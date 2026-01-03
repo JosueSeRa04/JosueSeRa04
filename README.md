@@ -79,18 +79,17 @@ JosueSeRa04@github
 
 ## GitHub Stats
 
+| Josue's Stats |
+| :---: |
+| [![Josue's github graph](https://github-readme-activity-graph.vercel.app/graph?username=JosueSeRa04&theme=react-dark&hide_border=true&area=true)](https://github.com/JosueSeRa04) |
+| [![Josue's github stats](https://github-readme-stats.vercel.app/api?username=JosueSeRa04&show_icons=true&theme=algolia)](https://github.com/JosueSeRa04) |
+| [![Josue's GitHub Streak](https://streak-stats.demolab.com/?user=JosueSeRa04&theme=algolia)](https://github.com/JosueSeRa04) |
 
-|                                                                     Josue's Stats                                                                     |
-|:------------------------------------------------------------------------------------------------------------------------------------------------------:|
-| ![Josue's 𝚐𝚒𝚝𝚑𝚞𝚋 𝚐𝚛𝚊𝚙𝚑](https://github-readme-activity-graph.vercel.app/graph?username=JosueSeRa04&theme=react-dark&hide_border=true&area=true) |
-| ![Josue's github stats](https://github-readme-stats.vercel.app/api?username=JosueSeRa04&show_icons=true&theme=algolia)              | 
-| ![Josue's GitHub Streak](https://streak-stats.demolab.com/?user=JosueSeRa04&theme=algolia)                   | 
-    
+<br/>
 
-|                                                                                                      Josue's Stars                                                                                                       |                                                           Top Languages                                                           |      
-|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------------------------------------------:|
-| ![Github Stars](https://github-readme-stats.vercel.app/api?username=JosueSeRa04&show_icons=true&locale=en&count_private=true&hide_rank=true&custom_title=My%20GitHub%20Stats&disable_animations=true&theme=algolia) | ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=JosueSeRa04&langs_count=8&theme=algolia&layout=compact) |
-
+| Josue's Stars & Langs | Top Languages |
+| :---: | :---: |
+| [![Github Stars](https://github-readme-stats.vercel.app/api?username=JosueSeRa04&show_icons=true&locale=en&hide_rank=true&custom_title=My%20GitHub%20Stats&disable_animations=true&theme=algolia)](https://github.com/JosueSeRa04) | [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=JosueSeRa04&langs_count=8&theme=algolia&layout=compact)](https://github.com/JosueSeRa04) |
 
 
 
