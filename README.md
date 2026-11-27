@@ -5,7 +5,7 @@ Hi, I'm Josue Serrano Ramos!
 
 <!-- Typing SVG by DenverCoder1 - https://github.com/DenverCoder1/readme-typing-svg -->
 <p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?lines=Artificial+Intelligence+Engineer;AI+Agents+%26+Intelligent+Automation;RAG+%26+LLM+Applications;Computer+Vision+%26+Document+AI;Full+Stack+Developer&center=true&width=500&height=45" alt="Typing SVG"></a>
+  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?lines=Artificial+Intelligence+Engineer;AI+Agents+%26+Intelligent+Automation;RAG+%26+LLM+Applications;Computer+Vision+%26+Document+AI&center=true&width=500&height=45" alt="Typing SVG"></a>
 </p>
 
 <img align="left" src="https://docs.pytorch.org/tutorials/_images/bot.png" alt="Obtained from PyTorch documentation" width="320" />
