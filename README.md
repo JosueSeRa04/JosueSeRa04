@@ -1,12 +1,11 @@
 <h1 align="center">
 Hi, I'm Josue Serrano Ramos!
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30"></h1>
- <!--<img src="https://komarev.com/ghpvc/?username=I-am-vishalmaurya&label=Profile%20Views&color=0e75b6&style=flat" align='right' alt="vishalmaurya" />-->
-<br/>
+  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30">
+</h1>
 
 <!-- Typing SVG by DenverCoder1 - https://github.com/DenverCoder1/readme-typing-svg -->
 <p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?lines=Artificial+Intelligence+Student;Full+Stack+Web+Developer;Freelancer;BA%20|%20AI%20|%20ML%20Enthusiastic;Always%20learning%20new%20things&center=true&width=380&height=45"></a>
+  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?lines=Artificial+Intelligence+Engineer;AI+Agents+%26+Intelligent+Automation;RAG+%26+LLM+Applications;Computer+Vision+%26+Document+AI;Full+Stack+Developer&center=true&width=500&height=45" alt="Typing SVG"></a>
 </p>
 
 <img align="left" src="https://docs.pytorch.org/tutorials/_images/bot.png" alt="Obtained from PyTorch documentation" width="320" />
@@ -15,110 +14,130 @@ Hi, I'm Josue Serrano Ramos!
 ```
 JosueSeRa04@github
 -------------------------
-💻 I am a self taught Full Stack Developer and a AI Developer
-📚 I have a Bachelors in Artificial Intelligence from the National Polytechnic Institute
-📝 I have a strong interest in Machine Learning
-🔭 Working on Bioinspired Algorithms on dynamic environments
-🌱 Learning about Neural Networks and Machine Learning stuff
-🌟 Main languages: Python, JavaScript, MATLAB
-🚩 Interested in Bioinspired Algoirthms Application development
-🎵 Love metal and clasical music 
+🤖 AI Engineer focused on AI Agents & Intelligent Automation
+🎓 B.S. in Artificial Intelligence Engineering, IPN - ESCOM (2026)
+💼 Experience in the technology, finance and insurance sectors
+🧠 Building multi-agent systems, RAG and LLM applications
+👁️ Computer Vision and Intelligent Document Processing
+🧬 Research on bioinspired algorithms in dynamic environments
+🌟 Main languages: Python, JavaScript, SQL
+📍 Mexico City
+🎵 Love metal and classical music
 ```
 <hr>
+<br clear="left"/>
 
+## 🚀 About Me
 
-## 🛠️ My Favorite Tools
+I turn business needs into AI solutions that work in real operations. Currently, my focus is on **AI agents and intelligent automation**. My experience covers the process from client requirements and prototyping to deployment and monitoring.
 
-### 👨‍💻 Programming Languages
+## 🔨 What I Build
+
+- 🤖 **AI Agents:** multi-agent systems and conversational assistants that automate complex workflows, with human support when needed.
+- 📚 **RAG & LLM Applications:** AI connected to knowledge sources to improve accuracy and reduce hallucinations.
+- 📄 **Document AI:** automatic data extraction and validation.
+- 👁️ **Computer Vision:** solutions such as damage valuation for auto insurance claims.
+- 🌐 **AI-Powered Platforms:** web and business chat solutions with smart routing and memory across conversations.
+- ⚙️ **Production-Ready AI:** model integration with governance, performance and cost management, automated testing and monitoring.
+
+## 🏆 Achievements & Research
+
+- 🥇 **1st Place, Advanced Category – ExpoESCOM, IPN** (2024): Route optimization platform for travel between Mexico's main cities, using nature-inspired algorithms, interactive maps and Microsoft Azure.
+- 📄 **Published Research on AI Optimization Algorithms – IPN** (Nov 2025): Comparison of nature-inspired algorithms under changing conditions, presented at a national AI conference. Hybrid techniques achieved a **23% improvement in convergence time** over individual implementations.
+- 🚇 **Thesis:** Prototype using bioinspired algorithms to optimize the emergency response system for Mexico City Metro users.
+
+## 🛠️ Tech Stack
+
+### 🤖 Generative AI & Agents
 
 <p>
-    <a href="https://github.com/search?q=user%3ADenverCoder1+is%3Arepo+language%3Acss"><img alt="CSS" src="https://img.shields.io/badge/CSS%20-%231572B6.svg?logo=css3&logoColor=white"></a>
-    <a href="https://github.com/search?q=user%3ADenverCoder1+is%3Arepo+language%3Ahtml"><img alt="HTML" src="https://img.shields.io/badge/HTML%20-%23E34F26.svg?logo=html5&logoColor=white"></a>
-    <a href="https://github.com/search?q=user%3ADenverCoder1+is%3Arepo+language%3Ajava"><img alt="Java" src="https://img.shields.io/badge/Java-%23007396.svg?logo=java&logoColor=white"></a>
-    <a href="https://github.com/search?q=user%3ADenverCoder1+is%3Arepo+language%3Ajavascript"><img alt="JavaScript" src="https://img.shields.io/badge/JavaScript%20-%23F7DF1E.svg?logo=javascript&logoColor=black"></a>
-    <a href="https://github.com/search?q=user%3ADenverCoder1+is%3Arepo+language%3Ajavascript"><img alt="NodeJS" src="https://img.shields.io/badge/Node.js%20-%2343853D.svg?logo=node.js&logoColor=white"></a>
-    <a href="https://github.com/search?q=user%3ADenverCoder1+is%3Arepo+language%3Apython"><img alt="Python" src="https://img.shields.io/badge/Python%20-%2314354C.svg?logo=python&logoColor=white"></a>
-    <a href="https://github.com/search?q=user%3ADenverCoder1+is%3Arepo+language%3Asql"><img alt="SQL" src="https://img.shields.io/badge/SQL%20-%23025E8C.svg?logo=amazon-dynamodb&logoColor=white"></a>
-    <a href="https://github.com/search?q=user%3ADenverCoder1+is%3Arepo+language%3Amatlab"><img alt="MATLAB" src="https://img.shields.io/badge/MATLAB%20-BD2000?logo=matlab3&logoColor=white"></a>
-    <a href="https://github.com/search?q=user%3ADenverCoder1+is%3Arepo+language%3Ac++"><img alt="C++" src="https://img.shields.io/badge/C++%20-05B6E3?logo=c++3&logoColor=white"></a>
-
-### 🧰 Frameworks and Libraries
-
-<p>
-    <a href="#"><img alt="Keras" src="https://img.shields.io/badge/Keras%20-%23D00000.svg?logo=Keras&logoColor=white"></a>
-    <a href="#"><img alt="NumPy" src="https://img.shields.io/badge/Numpy%20-%23013243.svg?logo=numpy&logoColor=white"></a>
-    <a href="#"><img alt="Pandas" src="https://img.shields.io/badge/Pandas%20-%23150458.svg?logo=pandas&logoColor=white"></a>
-    <a href="#"><img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow%20-%23FF6F00.svg?logo=TensorFlow&logoColor=white"></a>
-  <a href="#"><img alt="Scikit-Learn" src="https://img.shields.io/badge/SickitLearn%20-%5FB02C.svg?logo=ScikitLearn&logoColor=white"></a>
-    <a href="#"><img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"></a>
-    <a href="#"><img alt="React Native" src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"></a>
-
+  <img alt="LangChain" src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white">
+  <img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white">
+  <img alt="RAG" src="https://img.shields.io/badge/RAG-6A1B9A?style=for-the-badge">
+  <img alt="Multi-Agent Systems" src="https://img.shields.io/badge/Multi--Agent_Systems-00695C?style=for-the-badge">
 </p>
 
-### 🗄️ Databases and Cloud Hosting
+**Language models:** GPT · Gemini · Claude · Mistral · Llama
+
+### ☁️ Cloud & Deployment
 
 <p>
-    <a href="#"><img alt="MySQL" src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white"></a>
-    <a href="#"><img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-32696B?style=for-the-badge&logo=postgresql&logoColor=white"></a>
-    <a href="#"><img alt="Firebase" src ="https://img.shields.io/badge/Firebase-%23316192.svg?logo=firebase&logoColor=white"></a>
-    <a href="#"><img alt="GitHub Pages" src="https://img.shields.io/badge/GitHub%20Pages-%23327FC7.svg?logo=github&logoColor=white"></a>
+  <img alt="Azure AI Foundry" src="https://img.shields.io/badge/Azure_AI_Foundry-0078D4?style=for-the-badge">
+  <img alt="Google Vertex AI" src="https://img.shields.io/badge/Vertex_AI-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white">
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
+  <img alt="Firebase" src="https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white">
+  <img alt="GitHub Pages" src="https://img.shields.io/badge/GitHub_Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white">
 </p>
 
-### 💻 Software and Tools
+### 🧠 Machine Learning & Data
 
 <p>
-    <a href="#"><img alt="Adobe" src="https://img.shields.io/badge/Adobe%20-%23FF0000.svg?logo=adobe&logoColor=white"></a>
-    <a href="#"><img alt="Chrome" src="https://img.shields.io/badge/Chrome-3DDC84?logo=google-chrome&logoColor=white"></a>
-    <a href="#"><img alt="Colab" src="https://img.shields.io/badge/Colab-00b56a.svg?logo=google-colab&logoColor=white"></a>
-    <a href="#"><img alt="Git" src="https://img.shields.io/badge/Git%20-%23F05033.svg?logo=git&logoColor=white"></a>
-    <a href="#"><img alt="Google Sheets" src="https://img.shields.io/badge/Google%20Sheets%20-%2334A853.svg?logo=google%20sheets&logoColor=white"></a>
-    <a href="#"><img alt="Jupyter" src="https://img.shields.io/badge/Jupyter%20-%23F37626.svg?logo=Jupyter&logoColor=white"></a>
-    <a href="#"><img alt="Stack Overflow" src="https://img.shields.io/badge/-Stack%20Overflow-FE7A16?logo=stack-overflow&logoColor=white"></a>
-    <a href="#"><img alt="Visual Studio Code" src="https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?logo=visual-studio-code&logoColor=white"></a>
+  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white">
+  <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white">
+  <img alt="Keras" src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white">
+  <img alt="Scikit-Learn" src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white">
+  <img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white">
+  <img alt="Pandas" src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white">
 </p>
 
-## GitHub Stats
+### 👨‍💻 Languages & Web
+
+<p>
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
+  <img alt="SQL" src="https://img.shields.io/badge/SQL-025E8C?style=for-the-badge">
+  <img alt="Java" src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white">
+  <img alt="C++" src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white">
+  <img alt="MATLAB" src="https://img.shields.io/badge/MATLAB-BD2000?style=for-the-badge">
+  <img alt="HTML" src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white">
+  <img alt="CSS" src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css&logoColor=white">
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=nodedotjs&logoColor=white">
+  <img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
+  <img alt="React Native" src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
+</p>
+
+### 🗄️ Databases & Tools
+
+<p>
+  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white">
+  <img alt="Git" src="https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white">
+  <img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white">
+  <img alt="Google Colab" src="https://img.shields.io/badge/Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white">
+  <img alt="VS Code" src="https://img.shields.io/badge/VS_Code-0078D7?style=for-the-badge">
+</p>
+
+## 📊 GitHub Stats
 
 | Josue's Stats |
 | :---: |
 | [![Josue's github graph](https://github-readme-activity-graph.vercel.app/graph?username=JosueSeRa04&theme=react-dark&hide_border=true&area=true)](https://github.com/JosueSeRa04) |
 | [![Josue's github stats](https://github-readme-stats.vercel.app/api?username=JosueSeRa04&show_icons=true&theme=algolia)](https://github.com/JosueSeRa04) |
 | [![Josue's GitHub Streak](https://streak-stats.demolab.com/?user=JosueSeRa04&theme=algolia)](https://github.com/JosueSeRa04) |
+| [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=JosueSeRa04&langs_count=8&theme=algolia&layout=compact)](https://github.com/JosueSeRa04) |
 
-<br/>
-
-| Josue's Stars & Langs | Top Languages |
-| :---: | :---: |
-| [![Github Stars](https://github-readme-stats.vercel.app/api?username=JosueSeRa04&show_icons=true&locale=en&hide_rank=true&custom_title=My%20GitHub%20Stats&disable_animations=true&theme=algolia)](https://github.com/JosueSeRa04) | [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=JosueSeRa04&langs_count=8&theme=algolia&layout=compact)](https://github.com/JosueSeRa04) |
-
-
-
-<table style="border: none">
+<table>
   <tr>
   <td width="50%" valign="top">
 
-## Let's Work on Your Project Together!
+## 🤝 Let's Work Together!
 
-If you have any questions about front-end web development, feel free to <a href="mailto:serranoramosjosue@gmail.com">contact me through email</a> me.
+Do you have a process you want to automate with AI? <a href="mailto:josuserram@gmail.com">Send me an email</a> or connect with me on <a href="https://www.linkedin.com/in/josué-serrano-ramos-697377239/">LinkedIn</a>.
 
-You can hire me as a freelancer on <a href="https://www.linkedin.com/in/josué-serrano-ramos-697377239/">LinkedIn</a> to deploy your artificial intelligence project on web.
+🌐 Spanish (native) · English (intermediate, advanced technical reading)
 
   </td>
   <td width="50%" valign="top">
 
-## Everything makes sense if we think beyond what we can see.
+## 💭 Everything makes sense if we think beyond what we can see.
 
-**<img alt="Feedback" src="https://img.shields.io/badge/Ask%20me-anything-1abc9c.svg">**
+<img alt="Ask me anything" src="https://img.shields.io/badge/Ask%20me-anything-1abc9c.svg">
 
 “The first gulp from the glass of natural sciences will turn you into an atheist, but at the bottom of the glass God is waiting for you.”
-– Werner Heisenberg
+– Attributed to Werner Heisenberg
 
   </td>
   </tr>
 </table>
 
 ------
-
-
-
-
