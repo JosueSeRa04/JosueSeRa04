@@ -122,7 +122,7 @@ I turn business needs into AI solutions that work in real operations. Currently,
 
 ## 🤝 Let's Work Together!
 
-Do you have a process you want to automate with AI? <a href="mailto:josuserram@gmail.com">Send me an email</a> or connect with me on <a href="https://www.linkedin.com/in/josué-serrano-ramos-697377239/">LinkedIn</a>.
+Do you have a process you want to automate with AI? <a href="mailto:josuserram@gmail.com">Send me an email</a> or connect with me on <a href="www.linkedin.com/in/josueserranoramos">LinkedIn</a>.
 
 🌐 Spanish (native) · English (intermediate, advanced technical reading)
 
